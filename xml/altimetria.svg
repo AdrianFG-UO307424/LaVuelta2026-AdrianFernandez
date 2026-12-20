@@ -1,14 +1,41 @@
 <?xml version="1.0" encoding="UTF-8" ?>
-<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 -50 1200 500" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" width="1200" height="500">
     <!-- Fondo blanco -->
-    <rect width="1200" height="500" y="-50" fill="white"/>
-    <line x1="40" y1="400.0" x2="1150" y2="400.0" stroke="lightgray" stroke-width="1" stroke-dasharray="5,5"/>
-    <text x="5" y="404.0" font-family="Arial" font-size="12" fill="gray">0m</text>
-    <line x1="40" y1="275.0" x2="1150" y2="275.0" stroke="lightgray" stroke-width="1" stroke-dasharray="5,5"/>
-    <text x="5" y="279.0" font-family="Arial" font-size="12" fill="gray">500m</text>
-    <line x1="40" y1="150.0" x2="1150" y2="150.0" stroke="lightgray" stroke-width="1" stroke-dasharray="5,5"/>
-    <text x="5" y="154.0" font-family="Arial" font-size="12" fill="gray">1000m</text>
-    <line x1="40" y1="25.0" x2="1150" y2="25.0" stroke="lightgray" stroke-width="1" stroke-dasharray="5,5"/>
-    <text x="5" y="29.0" font-family="Arial" font-size="12" fill="gray">1500m</text>
-    <polyline points="50,400 50,384.5 85.48387096774194,384.5 120.96774193548387,362.25 156.4516129032258,354.5 191.93548387096774,337.5 227.4193548387097,324.25 262.90322580645164,200.0 298.3870967741936,190.25 333.87096774193554,268.25 369.3548387096775,280.0 404.83870967741944,250.0 440.3225806451614,237.5 475.80645161290334,202.5 511.2903225806453,225.0 546.7741935483872,322.5 582.2580645161291,337.5 617.7419354838711,335.0 653.225806451613,335.0 688.709677419355,334.25 724.1935483870969,375.0 759.6774193548389,387.5 795.1612903225808,396.0 830.6451612903228,396.5 866.1290322580647,294.5 901.6129032258067,395.0 937.0967741935486,395.0 972.5806451612906,396.5 1008.0645161290325,300.0 1043.5483870967744,229.5 1079.0322580645163,221.75 1114.5161290322583,325.0 1150.0000000000002,394.25 1150.0000000000002,400 50,400" fill="#e34234" stroke="#b30000" stroke-width="2" />
+    <rect width="1200" height="500" y="0" fill="white"/>
+    <line x1="90" y1="432.0" x2="1130" y2="432.0" stroke="#c7cdd2" stroke-width="1" stroke-dasharray="5,5"/>
+    <text x="10" y="439.0" font-family="Arial" font-size="20" fill="#39444f">0 m</text>
+    <line x1="90" y1="369.5" x2="1130" y2="369.5" stroke="#c7cdd2" stroke-width="1" stroke-dasharray="5,5"/>
+    <text x="10" y="376.5" font-family="Arial" font-size="20" fill="#39444f">250 m</text>
+    <line x1="90" y1="307.0" x2="1130" y2="307.0" stroke="#c7cdd2" stroke-width="1" stroke-dasharray="5,5"/>
+    <text x="10" y="314.0" font-family="Arial" font-size="20" fill="#39444f">500 m</text>
+    <line x1="90" y1="244.5" x2="1130" y2="244.5" stroke="#c7cdd2" stroke-width="1" stroke-dasharray="5,5"/>
+    <text x="10" y="251.5" font-family="Arial" font-size="20" fill="#39444f">750 m</text>
+    <line x1="90" y1="182.0" x2="1130" y2="182.0" stroke="#c7cdd2" stroke-width="1" stroke-dasharray="5,5"/>
+    <text x="10" y="189.0" font-family="Arial" font-size="20" fill="#39444f">1000 m</text>
+    <line x1="90.0" y1="432" x2="90.0" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="68.0" y="472" font-family="Arial" font-size="21" fill="#39444f">0 km</text>
+    <line x1="236.4788732394366" y1="432" x2="236.4788732394366" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="209.4788732394366" y="472" font-family="Arial" font-size="21" fill="#39444f">25 km</text>
+    <line x1="382.9577464788732" y1="432" x2="382.9577464788732" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="355.9577464788732" y="472" font-family="Arial" font-size="21" fill="#39444f">50 km</text>
+    <line x1="529.4366197183099" y1="432" x2="529.4366197183099" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="502.4366197183099" y="472" font-family="Arial" font-size="21" fill="#39444f">75 km</text>
+    <line x1="675.9154929577464" y1="432" x2="675.9154929577464" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="643.9154929577464" y="472" font-family="Arial" font-size="21" fill="#39444f">100 km</text>
+    <line x1="822.3943661971831" y1="432" x2="822.3943661971831" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="790.3943661971831" y="472" font-family="Arial" font-size="21" fill="#39444f">125 km</text>
+    <line x1="968.8732394366198" y1="432" x2="968.8732394366198" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="936.8732394366198" y="472" font-family="Arial" font-size="21" fill="#39444f">150 km</text>
+    <line x1="1130.0" y1="432" x2="1130.0" y2="442" stroke="#39444f" stroke-width="2"/>
+    <text x="1088.0" y="472" font-family="Arial" font-size="21" fill="#39444f">177,5 km</text>
+    <polyline points="90,432 90.0,416.5 101.13239436619719,416.5 126.91267605633803,394.25 215.38591549295774,386.5 261.087323943662,369.5 267.5323943661972,356.25 339.6,232.0 351.3183098591549,222.25 394.67605633802816,300.25 412.8394366197183,312.0 450.3380281690141,282.0 453.2676056338028,269.5 477.2901408450704,234.5 492.5239436619718,257.0 552.8732394366198,354.5 590.9577464788732,369.5 599.7464788732394,367.0 607.9492957746479,367.0 636.6591549295774,366.25 713.4140845070423,407.0 742.1239436619718,419.5 775.5211267605633,428.0 793.6845070422535,426.5 842.9014084507043,326.5 893.8760563380282,427.0 906.7661971830986,427.0 920.8281690140846,428.5 984.6929577464789,332.0 991.1380281690141,261.5 1008.7154929577465,253.75 1025.1211267605634,357.0 1130.0,426.25 1130,432 90,432" fill="#e34234" stroke="#b30000" stroke-width="2"/>
+    <line x1="351.3183098591549" y1="210.25" x2="351.3183098591549" y2="432" stroke="black" stroke-width="2"/>
+    <text x="339.3183098591549" y="67.25" style="writing-mode: tb;" font-family="Arial" font-size="20" font-weight="bold" fill="#252532">La Serratella</text>
+    <text x="364.3183098591549" y="42.25" style="writing-mode: tb;" font-family="Arial" font-size="21" fill="#902020">km 44,6 · 839 m</text>
+    <line x1="477.2901408450704" y1="222.5" x2="477.2901408450704" y2="432" stroke="black" stroke-width="2"/>
+    <text x="465.2901408450704" y="9.5" style="writing-mode: tb;" font-family="Arial" font-size="20" font-weight="bold" fill="#252532">Coll de la Bandereta</text>
+    <text x="490.2901408450704" y="54.5" style="writing-mode: tb;" font-family="Arial" font-size="21" fill="#902020">km 66,1 · 790 m</text>
+    <line x1="1008.7154929577465" y1="241.75" x2="1008.7154929577465" y2="432" stroke="black" stroke-width="2"/>
+    <text x="996.7154929577465" y="128.75" style="writing-mode: tb;" font-family="Arial" font-size="20" font-weight="bold" fill="#252532">El Bartolo</text>
+    <text x="1021.7154929577465" y="73.75" style="writing-mode: tb;" font-family="Arial" font-size="21" fill="#902020">km 156,8 · 713 m</text>
 </svg>

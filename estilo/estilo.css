@@ -38,21 +38,26 @@ body {
 }
 
 /* Especificidad: 001, 001 */
-header, footer {
+header,
+footer {
     background-color: var(--color-principal);
     color: var(--color-blanco);
 }
 
 /* Especificidad: 002, 002 */
-header a, footer a {
-    color: var(--color-blanco); /* ADVERTENCIA: color de fondo heredado de header y footer --color-principal */
+header a,
+footer a {
+    color: var(--color-blanco); /* ADVERTENCIA: fondo transparente sobre el color principal de header y footer */
     text-decoration: none;
 }
 
 /* Especificidad: 001, 001, 001, 001, 001 */
-h2, h3, h4, h5, h6 {
-    color: var(--color-principal); /* ADVERTENCIA: color de fondo heredado del body --color-blanco */
-
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: var(--color-principal); /* ADVERTENCIA: fondo transparente sobre el fondo blanco del body */
 }
 
 /* Especificidad: 010 */
@@ -61,45 +66,42 @@ h2, h3, h4, h5, h6 {
     color: var(--color-principal);
 }
 
-/* Especificidad: 003 */
-header + nav > ol {
+/* Especificidad: 013 */
+body>nav[aria-label="migas"]>ol {
     font-size: 0.9em;
-    list-style: none;
-    padding: 0;
-    margin: 0;
 }
 
-/* Especificidad: 004 */
-header + nav > ol > li {
-    display: inline;
-}
-
-/* Especificidad: 014 */
-header + nav > ol > li:last-child {
+/* Especificidad: 024 */
+body>nav[aria-label="migas"]>ol>li:last-child {
     font-weight: bold;
 }
 
 /* Especificidad: 014 */
-section:has(picture) > ul > li:first-child {
+section:has(picture)>ul>li:first-child {
     font-size: 1.3em;
     font-weight: bold;
 }
 
 /* Especificidad: 014 */
-section:has(picture) > ul > li:nth-child(3) {
+section:has(picture)>ul>li:nth-child(3) {
     font-size: 1.3em;
 }
 
 /* Especificidad: 014 */
-section:has(picture) > ul > li:nth-child(4) {
+section:has(picture)>ul>li:nth-child(4) {
     font-weight: bold;
 }
 
 @media (max-width: 768px) {
 
     /* Especificidad: 003, 003 */
-    section:has(video) > video,
-    section:has(video) > audio {
+    section:has(video)>video,
+    section:has(video)>audio {
         max-width: 100%;
     }
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    border: none;
 }

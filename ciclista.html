@@ -3,7 +3,7 @@
 <html lang="es">
 
 <head>
-    <link rel="icon" href="multimedia/favicon.ico"/>
+    <link rel="icon" href="multimedia/favicon.ico" />
     <!-- Datos que describen el documento -->
     <meta charset="UTF-8" />
     <title>LaVuelta2026:Ciclista</title>
@@ -16,12 +16,16 @@
     <!--Enlace a las hojas de estilo-->
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
 </head>
 
 <body>
     <!-- contenido de ciclista.html  -->
     <header>
         <h1><a href="index.html" title="Pagina principal de LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
 
         <nav>
             <a href="index.html" title="Página de inicio">Inicio</a>
@@ -29,11 +33,25 @@
             <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
             <a href="etapa.html" title="Detalles y recorrido de la etapa">Etapa</a>
             <a href="meteorologia.html" title="Previsión meteorologica para la etapa">Meteorología</a>
-            <a href="clasificaciones.html" title="Resultados de la etapa">clasificaciones</a>
+            <a href="clasificaciones.php" title="Resultados de la etapa">clasificaciones</a>
             <a href="juegos.html" title="Juego de preguntas sobre la etapa">Juegos</a>
             <a href="ayuda.html" title="Ayuda acerca del uso de la aplicación">Ayuda</a>
         </nav>
     </header>
+
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+
+        <a href="php/admin.php" title="Acceso a la administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
     <nav aria-label="migas">
         <ol>

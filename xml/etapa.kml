@@ -100,28 +100,28 @@
              <name>Mas de Sant Pau</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0200,40.3200,480</coordinates>
+                <coordinates>-0.0090,40.3439,480</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Cruce izda. La Serra</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0150,40.2800,600</coordinates>
+                <coordinates>-0.0450,40.2960,600</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Mas de Cervera</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0150,40.2700,650</coordinates>
+                <coordinates>-0.0432,40.2960,650</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>La Serra d'en Galceran</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0100,40.2500,700</coordinates>
+                <coordinates>-0.0197,40.2694,700</coordinates>
              </Point>
          </Placemark>
          <Placemark>
@@ -135,21 +135,21 @@
              <name>Vall d'Alba</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0300,40.1800,250</coordinates>
+                <coordinates>-0.0330,40.1810,250</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Rotonda izda. Cabanes</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0350,40.1700,260</coordinates>
+                <coordinates>-0.0260,40.1700,260</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Rotonda dcha. Cabanes</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0380,40.1600,260</coordinates>
+                <coordinates>-0.0110,40.1740,260</coordinates>
              </Point>
          </Placemark>
          <Placemark>
@@ -163,35 +163,35 @@
              <name>Cruce dcha. Oropesa</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0600,40.1200,100</coordinates>
+                <coordinates>0.1500,40.1420,100</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Oropesa (ext.)</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0800,40.1000,50</coordinates>
+                <coordinates>0.1260,40.1025,50</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Benicàssim</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0640,40.0540,16</coordinates>
+                <coordinates>0.0910,40.0600,16</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Rotonda N-340a</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0600,40.0500,20</coordinates>
+                <coordinates>0.0160,40.0365,20</coordinates>
              </Point>
          </Placemark>
          <Placemark>
              <name>Rotonda CV-149</name>
              <styleUrl>#amarillo</styleUrl>
              <Point>
-                <coordinates>0.0500,40.0530,20</coordinates>
+                <coordinates>0.0400,40.0435,20</coordinates>
              </Point>
          </Placemark>
          <Placemark>
@@ -233,7 +233,7 @@
              <name>Puerto 2</name>
              <styleUrl>#verde</styleUrl>
              <Point>
-                <coordinates>0.0410,40.2860,790</coordinates>
+                <coordinates>-0.0328,40.2760,790</coordinates>
              </Point>
          </Placemark>
          <Placemark>
@@ -254,7 +254,7 @@
              <name>Sprint 1</name>
              <styleUrl>#azul</styleUrl>
              <Point>
-                <coordinates>0.0640,40.0540,14</coordinates>
+                <coordinates>0.0640,40.0540,22</coordinates>
              </Point>
          </Placemark>
          <Placemark>
@@ -280,23 +280,23 @@
             0.0300,40.3000,800
             0.0280,40.3130,839
             0.0230,40.3570,527
-            0.0200,40.3200,480
-            0.0150,40.2800,600
-            0.0150,40.2700,650
-            0.0410,40.2860,790
-            0.0100,40.2500,700
+            -0.0090,40.3439,480
+            -0.0450,40.2960,600
+            -0.0432,40.2960,650
+            -0.0328,40.2760,790
+            -0.0197,40.2694,700
             0.0260,40.2090,310
-            0.0300,40.1800,250
-            0.0350,40.1700,260
-            0.0380,40.1600,260
+            -0.0330,40.1810,250
+            -0.0260,40.1700,260
+            -0.0110,40.1740,260
             0.0410,40.1570,263
-            0.0600,40.1200,100
-            0.0800,40.1000,50
-            0.0640,40.0540,16
-            0.0640,40.0540,14
+            0.1500,40.1420,100
+            0.1260,40.1025,50
+            0.0910,40.0600,16
+            0.0640,40.0540,22
             0.0290,40.0760,422
-            0.0600,40.0500,20
-            0.0500,40.0530,20
+            0.0160,40.0365,20
+            0.0400,40.0435,20
             0.0640,40.0540,14
             0.0400,40.0700,400
             0.0300,40.0800,682
