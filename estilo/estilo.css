@@ -47,7 +47,8 @@ footer {
 /* Especificidad: 002, 002 */
 header a,
 footer a {
-    color: var(--color-blanco); /* ADVERTENCIA: fondo transparente sobre el color principal de header y footer */
+    color: var(--color-blanco);
+    /* ADVERTENCIA: fondo transparente sobre el color principal de header y footer */
     text-decoration: none;
 }
 
@@ -57,7 +58,13 @@ h3,
 h4,
 h5,
 h6 {
-    color: var(--color-principal); /* ADVERTENCIA: fondo transparente sobre el fondo blanco del body */
+    color: var(--color-principal);
+    /* ADVERTENCIA: fondo transparente sobre el fondo blanco del body */
+}
+
+/* Especificidad: 003 */
+header nav a {
+    font-size: 1.1em;
 }
 
 /* Especificidad: 010 */
@@ -101,13 +108,10 @@ p.instrucciones {
     font-size: 1.1em;
 }
 
-@media (max-width: 768px) {
-
-    /* Especificidad: 003, 003 */
-    section:has(video)>video,
-    section:has(video)>audio {
-        max-width: 100%;
-    }
+/* Especificidad: 003, 003 */
+section:has(video)>video,
+section:has(video)>audio {
+    max-width: 100%;
 }
 
 /* Especificidad: 001 */

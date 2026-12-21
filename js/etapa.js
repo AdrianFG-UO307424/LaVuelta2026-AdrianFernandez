@@ -87,7 +87,7 @@ class Etapa {
         const listaReferencias = $("<ul></ul>");
         const referencias = this.xml.getElementsByTagName("referencia");
 
-        Array.from(referencias).forEach(referencia => {
+        Array.from(referencias).forEach((referencia, indice) => {
             const valor = referencia.textContent.trim();
             const elemento = $("<li></li>");
 
@@ -96,7 +96,7 @@ class Etapa {
                     href: valor,
                     target: "_blank",
                     rel: "noopener noreferrer"
-                }).text(valor);
+                }).text("Referencia " + (indice + 1));
 
                 elemento.append(enlace);
             } else {
@@ -240,8 +240,10 @@ class Etapa {
     }
 
     limpiarSelector() {
-        document.querySelector('label[for="archivoXML"]').remove();
-        document.getElementById("archivoXML").remove();
+
+        document.querySelector("main > p.instrucciones").remove();
+        document.querySelector("main > ol").remove();
+
     }
 }
 

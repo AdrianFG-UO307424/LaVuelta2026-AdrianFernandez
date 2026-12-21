@@ -176,6 +176,19 @@ header {
 }
 
 /* Especificidad: 002 */
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em;
+    margin-left: 1em;
+}
+
+/* Especificidad: 003 */
+header nav a {
+    padding: 0.5em 0.4em;
+}
+
+/* Especificidad: 002 */
 header>button {
     display: none;
 }
@@ -241,12 +254,25 @@ main>section#noticias {
     display: block;
 }
 
+/* Especificidad: 001 */
+search {
+    display: flex;
+    align-items: center;
+    gap: 0.3em;
+}
+
+/* Especificidad: 011 */
+input[type="search"] {
+    min-width: 0;
+}
+
 @media (max-width: 1024px) {
 
     /* Especificidad: 004, 014 */
     main>section:has(article + article),
     main>section:first-of-type:has(article + article) {
-        grid-template-columns: repeat(2, 1fr); /* ADVERTENCIA: se reduce la cuadrícula de cuatro a dos columnas en tablet */
+        grid-template-columns: repeat(2, 1fr);
+        /* ADVERTENCIA: se reduce la cuadrícula de cuatro a dos columnas en tablet */
     }
 
     /* Especificidad: 001 */
@@ -258,32 +284,58 @@ main>section#noticias {
 
     /* Especificidad: 002 */
     header>button {
-        display: block; /* ADVERTENCIA: se muestra el botón del menú en tablet y móvil */
+        display: block;
+        /* ADVERTENCIA: se muestra el botón del menú en tablet y móvil */
         margin-bottom: 1em;
     }
 
     /* Especificidad: 002 */
     header nav {
         display: none;
-        flex-wrap: wrap;
-        justify-content: space-around;
+        /* ADVERTENCIA: se oculta el menú en tablet y móvil */
+        margin-left: 0;
+        /* ADVERTENCIA: se elimina el margen lateral del menú */
+        margin-bottom: 1em;
         align-self: stretch;
     }
 
     /* Especificidad: 011 */
     nav.abierto {
         display: flex;
+        /* ADVERTENCIA: se muestra el menú al pulsar el botón */
         flex-direction: column;
         gap: 1em;
+        /* ADVERTENCIA: se aumenta la separación entre los enlaces */
+    }
+
+    /* Especificidad: 012 */
+    body>nav[aria-label="migas"] {
+        display: none;
     }
 }
 
 @media (max-width: 768px) {
 
+    /* Especificidad: 001 */
+    body {
+        grid-template-areas:
+            "cabecera"
+            "migas"
+            "herramientas"
+            "contenido"
+            "pie";
+        /* ADVERTENCIA: se reorganizan las áreas en una columna para móviles */
+        grid-template-columns: 1fr;
+        /* ADVERTENCIA: se reduce la cuadrícula a una columna en móviles */
+        grid-template-rows: auto auto auto 1fr auto;
+        /* ADVERTENCIA: se añade una fila para separar las migas de las herramientas */
+    }
+
     /* Especificidad: 004, 014 */
     main>section:has(article + article),
     main>section:first-of-type:has(article + article) {
-        grid-template-columns: 1fr; /* ADVERTENCIA: se reduce la cuadrícula a una columna en móviles */
+        grid-template-columns: 1fr;
+        /* ADVERTENCIA: se reduce la cuadrícula a una columna en móviles */
     }
 
     /* Especificidad: 003 */
@@ -294,6 +346,12 @@ main>section#noticias {
 
     /* Especificidad: 102 */
     main>div#mapa-etapa {
-        height: 22em; /* ADVERTENCIA: se reduce la altura del mapa en dispositivos móviles */
+        height: 22em;
+        /* ADVERTENCIA: se reduce la altura del mapa en dispositivos móviles */
     }
+}
+
+/* Especificidad: 011 */
+input[type="file"] {
+    max-width: 100%;
 }
