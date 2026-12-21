@@ -58,6 +58,11 @@ class Buscador {
             }));
         });
 
+        const primeraCoincidencia = document.querySelector("mark");
+
+        if (primeraCoincidencia !== null) {
+            primeraCoincidencia.scrollIntoView();
+        }
     }
 
     limpiar_busqueda() {
