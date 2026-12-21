@@ -67,13 +67,23 @@
 
     <main>
         <h2>Etapa</h2>
-        <label for="archivoXML">Selecciona el archivo XML de la etapa (si no lo tiene lo puede descargar en el enlace de
-            abajo)</label>
-        <input type="file" id="archivoXML" accept=".xml">
 
-        <p>
-            <a href="xml/etapaEsquema.xml" download="etapaEsquema.xml">Descargar XML de la etapa</a>
+        <p class="instrucciones">
+            <strong>Para visualizar los datos y el recorrido de la etapa,
+                sigue estos dos pasos:</strong>
         </p>
+
+        <ol>
+            <li>
+                <a href="xml/etapaEsquema.xml" download>
+                    Descargar XML de la etapa
+                </a>
+            </li>
+            <li>
+                <label for="archivoXML">Selecciona el archivo XML descargado:</label>
+                <input type="file" id="archivoXML" accept=".xml">
+            </li>
+        </ol>
     </main>
 
     <footer>

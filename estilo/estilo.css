@@ -92,6 +92,15 @@ section:has(picture)>ul>li:nth-child(4) {
     font-weight: bold;
 }
 
+/* Especificidad: 011 */
+p.instrucciones {
+    background-color: var(--color-secundario);
+    color: var(--color-principal);
+    border-left: 0.3em solid var(--color-principal);
+    padding: 1em;
+    font-size: 1.1em;
+}
+
 @media (max-width: 768px) {
 
     /* Especificidad: 003, 003 */
@@ -101,7 +110,14 @@ section:has(picture)>ul>li:nth-child(4) {
     }
 }
 
+/* Especificidad: 001 */
+search {
+    border: 2px solid var(--color-principal);
+    padding: 0.5em;
+}
+
 /* Especificidad: 011 */
 input[type="search"] {
     border: none;
+    font-size: 1.1em;
 }

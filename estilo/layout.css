@@ -119,13 +119,8 @@ div:has(search) {
     display: flex;
     justify-self: end;
     align-items: center;
-    gap: 1em;
+    gap: 1em 3em;
     margin: 1em;
-}
-
-/* Especificidad: 001 */
-search {
-    border: 1px solid currentColor;
 }
 
 /* Especificidad: 012 */
