@@ -87,6 +87,12 @@ class Etapa {
         const listaReferencias = $("<ul></ul>");
         const referencias = this.xml.getElementsByTagName("referencia");
 
+        const nombresReferencias = [
+            "Información sobre Alcossebre",
+            "Información sobre Castelló",
+            "Información oficial de la etapa 6"
+        ];
+
         Array.from(referencias).forEach((referencia, indice) => {
             const valor = referencia.textContent.trim();
             const elemento = $("<li></li>");
@@ -96,7 +102,7 @@ class Etapa {
                     href: valor,
                     target: "_blank",
                     rel: "noopener noreferrer"
-                }).text("Referencia " + (indice + 1));
+                }).text(nombresReferencias[indice]);
 
                 elemento.append(enlace);
             } else {
