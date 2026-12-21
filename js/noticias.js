@@ -49,10 +49,12 @@ class Noticias {
     mostrarNoticias() {
         const seccion = $("<section></section>").attr("id", "noticias");
         const titulo = $("<h2></h2>").text("Noticias");
+        const lista = $("<ul></ul>");
 
         seccion.append(titulo);
 
         this.noticias.forEach(noticia => {
+            const elemento = $("<li></li>");
             const articulo = $("<article></article>");
 
             const titular = $("<h3></h3>").text(noticia.titulo);
@@ -62,13 +64,16 @@ class Noticias {
                 href: noticia.enlace,
                 target: "_blank",
                 rel: "noopener noreferrer"
-            }).text("Leer noticia completa");
+            }).text("Leer noticia: " + noticia.titulo);
 
             articulo.append(titular, entradilla, enlace);
-            seccion.append(articulo);
+            elemento.append(articulo);
+            lista.append(elemento);
         });
 
-        if (this.noticias.length === 0) {
+        if (this.noticias.length > 0) {
+            seccion.append(lista);
+        } else {
             seccion.append(
                 $("<p></p>").text("No se han encontrado noticias disponibles.")
             );
