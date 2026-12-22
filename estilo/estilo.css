@@ -116,7 +116,6 @@ section:has(video)>audio {
 /* Especificidad: 001 */
 search {
     border: 2px solid var(--color-principal);
-    padding: 0.5em;
 }
 
 /* Especificidad: 011 */

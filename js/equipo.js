@@ -67,15 +67,6 @@ class Equipo {
     }
 
     async leerEquipo() {
-        const respuesta = await fetch("js/lavuelta.json");
-        const datos = await respuesta.json();
-
-        const equipo = datos.equipos.find(e => e.codigo_uci === this.codigoUCI);
-
-        this.alinearCiclistas(equipo.corredores);
-    }
-
-    async leerEquipo() {
         const respuesta = await fetch("js/recursos/lavuelta.json");
         const datos = await respuesta.json();
 

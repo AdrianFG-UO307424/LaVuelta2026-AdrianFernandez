@@ -252,18 +252,25 @@ main>div#mapa-etapa {
 /* Especificidad: 102 */
 main>section#noticias {
     display: block;
+    text-align: left;
+    justify-items: start;
 }
 
-/* Especificidad: 001 */
-search {
-    display: flex;
-    align-items: center;
-    gap: 0.3em;
+/* Especificidad: 103 */
+main>section#noticias>ul {
+    padding: 0;
+    list-style: none;
 }
 
 /* Especificidad: 011 */
 input[type="search"] {
     min-width: 0;
+}
+
+/* Especificidad: 003 */
+main>article>img {
+    max-width: 100%;
+    height: auto;
 }
 
 @media (max-width: 1024px) {
