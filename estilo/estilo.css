@@ -103,7 +103,6 @@ section:has(picture)>ul>li:nth-child(4) {
 p.instrucciones {
     background-color: var(--color-secundario);
     color: var(--color-principal);
-    border-left: 0.3em solid var(--color-principal);
     padding: 1em;
     font-size: 1.1em;
 }
